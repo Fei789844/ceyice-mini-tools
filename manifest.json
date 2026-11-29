@@ -75,5 +75,12 @@
     "status": "网页版；2026-11-27 未提交小红书",
     "app_id": null,
     "zip_sha256": "9028ece16ebdabee1eacc646fdb0ca8e3f27383b08447c9cee97fc5b6be92c61"
+  },
+  {
+    "project": "inner-stopwatch",
+    "name": "心里的秒表",
+    "status": "网页版；2026-11-29 未提交小红书",
+    "app_id": null,
+    "zip_sha256": "b66bf5d6a11e0c6f80ff03f646a966f5d755b5267fa3eff92ab25426eab570cb"
   }
 ]
