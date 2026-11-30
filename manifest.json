@@ -82,5 +82,12 @@
     "status": "网页版；2026-11-29 未提交小红书",
     "app_id": null,
     "zip_sha256": "b66bf5d6a11e0c6f80ff03f646a966f5d755b5267fa3eff92ab25426eab570cb"
+  },
+  {
+    "project": "ribbon-cut",
+    "name": "一眼分丝带",
+    "status": "网页版；2026-11-30 未提交小红书",
+    "app_id": null,
+    "zip_sha256": "63d3d9abd20ce304c69b7e516caf0ce1925cb42d218d728c35689317fcb7d55c"
   }
 ]
