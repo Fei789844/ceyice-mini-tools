@@ -8,6 +8,7 @@
 | [理想好友·双人版](projects/friendship-duo) | 两人作答、答题相似度、相处说明书 | 本地完成，未上传 |
 | [周末回血方式](projects/weekend-recharge) | 六题找到自己的休息安排 | 已发布 |
 | [开工第一步](projects/first-step) | 六题找个容易开始的小动作 | 已发布 |
+| [镜中箭头](projects/mirror-arrows) | 看箭头，猜倒影 | 仅网页版 |
 | [一眼分丝带](projects/ribbon-cut) | 凭眼力分出指定比例的丝带 | 仅网页版 |
 | [心里的秒表](projects/inner-stopwatch) | 凭感觉按停，测测时间差 | 仅网页版 |
 | [今天的三色卡](projects/three-colors) | 三题搭配底色、字色和点缀色 | 仅网页版 |

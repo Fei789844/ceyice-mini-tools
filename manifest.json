@@ -89,5 +89,12 @@
     "status": "网页版；2026-11-30 未提交小红书",
     "app_id": null,
     "zip_sha256": "63d3d9abd20ce304c69b7e516caf0ce1925cb42d218d728c35689317fcb7d55c"
+  },
+  {
+    "project": "mirror-arrows",
+    "name": "镜中箭头",
+    "status": "网页版；2026-12-01 未提交小红书",
+    "app_id": null,
+    "zip_sha256": "d96204b56f3edea08e2ad388066d5d54a97d0d973aa3bdf47f8b5038747a16ae"
   }
 ]
