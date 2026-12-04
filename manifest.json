@@ -103,5 +103,12 @@
     "status": "2026-12-03 本地完成，未提交小红书",
     "app_id": null,
     "zip_sha256": "5f8bacfb95027ab851bb086a86a79b904e0af6c6e7f3409e936a762e5f87cd20"
+  },
+  {
+    "project": "calendar-hop",
+    "name": "日历跳格",
+    "status": "2026-12-04 本地完成，未提交小红书",
+    "app_id": null,
+    "zip_sha256": "cace785d04f769607b30f0708ef10924fdac444c7609a723e9065f6f0f0646e2"
   }
 ]

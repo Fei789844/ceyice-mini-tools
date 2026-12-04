@@ -8,6 +8,7 @@
 | [理想好友·双人版](projects/friendship-duo) | 两人作答、答题相似度、相处说明书 | 本地完成，未上传 |
 | [周末回血方式](projects/weekend-recharge) | 六题找到自己的休息安排 | 已发布 |
 | [开工第一步](projects/first-step) | 六题找个容易开始的小动作 | 已发布 |
+| [日历跳格](projects/calendar-hop) | 跳过几天，是周几？ | 仅网页版 |
 | [零钱补齐](projects/coin-topup) | 还差几角满一元？ | 仅网页版 |
 | [镜中箭头](projects/mirror-arrows) | 看箭头，猜倒影 | 仅网页版 |
 | [一眼分丝带](projects/ribbon-cut) | 凭眼力分出指定比例的丝带 | 仅网页版 |
