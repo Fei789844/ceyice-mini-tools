@@ -110,5 +110,12 @@
     "status": "2026-12-04 本地完成，未提交小红书",
     "app_id": null,
     "zip_sha256": "cace785d04f769607b30f0708ef10924fdac444c7609a723e9065f6f0f0646e2"
+  },
+  {
+    "project": "snow-window",
+    "name": "雪窗记忆",
+    "status": "2026-12-07 本地完成，未提交小红书",
+    "app_id": null,
+    "zip_sha256": "ce671c8bf5b35529e924705c4a14925c92e50375029042d3390c86e4020a905d"
   }
 ]
