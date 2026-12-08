@@ -117,5 +117,12 @@
     "status": "2026-12-07 本地完成，未提交小红书",
     "app_id": null,
     "zip_sha256": "ce671c8bf5b35529e924705c4a14925c92e50375029042d3390c86e4020a905d"
+  },
+  {
+    "project": "winter-stars",
+    "name": "冬夜找星",
+    "status": "2026-12-08 本地完成，未提交小红书",
+    "app_id": null,
+    "zip_sha256": "a0a9c718969fb65d31ad5103dabd1ddeb65b1f9902bb477dcbd41b56e83877ab"
   }
 ]
