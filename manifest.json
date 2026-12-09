@@ -124,5 +124,12 @@
     "status": "2026-12-08 本地完成，未提交小红书",
     "app_id": null,
     "zip_sha256": "a0a9c718969fb65d31ad5103dabd1ddeb65b1f9902bb477dcbd41b56e83877ab"
+  },
+  {
+    "project": "scarf-pattern",
+    "name": "围巾接花",
+    "status": "2026-12-09 本地完成，未提交小红书",
+    "app_id": null,
+    "zip_sha256": "e90dc3c56e413c20fe483de3541542ba557b40cfef9c1d8385df6caf15d56c6b"
   }
 ]
