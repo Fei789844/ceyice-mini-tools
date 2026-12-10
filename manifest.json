@@ -131,5 +131,12 @@
     "status": "2026-12-09 本地完成，未提交小红书",
     "app_id": null,
     "zip_sha256": "e90dc3c56e413c20fe483de3541542ba557b40cfef9c1d8385df6caf15d56c6b"
+  },
+  {
+    "project": "winter-mug",
+    "name": "冬日热饮签",
+    "status": "2026-12-10 本地完成，未提交小红书",
+    "app_id": null,
+    "zip_sha256": "c7d4cafa25481023c188e089333d62553dfb7718a928963744c2c1eeb28bff74"
   }
 ]
