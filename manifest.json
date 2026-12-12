@@ -145,5 +145,12 @@
     "status": "2026-12-11 本地完成，未提交小红书",
     "app_id": null,
     "zip_sha256": "c893c85a676d842cc5382c0779eee4e162bf52fd5c261182d56b7dee2dfcd962"
+  },
+  {
+    "project": "winter-bookmark",
+    "name": "冬日书签",
+    "status": "2026-12-12 本地完成，未提交小红书",
+    "app_id": null,
+    "zip_sha256": "60f8c1f368daf4737bd0e202fac9ea01c2902a3b0f04c857115f5b1169464548"
   }
 ]

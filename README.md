@@ -8,6 +8,7 @@
 | [理想好友·双人版](projects/friendship-duo) | 两人作答、答题相似度、相处说明书 | 本地完成，未上传 |
 | [周末回血方式](projects/weekend-recharge) | 六题找到自己的休息安排 | 已发布 |
 | [开工第一步](projects/first-step) | 六题找个容易开始的小动作 | 已发布 |
+| [冬日书签](projects/winter-bookmark) | 每天读到哪一页 | 仅网页版 |
 | [冬日明信片](projects/winter-postcard) | 给惦记的人写张卡 | 仅网页版 |
 | [冬日热饮签](projects/winter-mug) | 按口味挑一杯热饮 | 仅网页版 |
 | [围巾接花](projects/scarf-pattern) | 看花纹，接下一针 | 仅网页版 |
