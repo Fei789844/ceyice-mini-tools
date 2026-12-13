@@ -152,5 +152,12 @@
     "status": "2026-12-12 本地完成，未提交小红书",
     "app_id": null,
     "zip_sha256": "60f8c1f368daf4737bd0e202fac9ea01c2902a3b0f04c857115f5b1169464548"
+  },
+  {
+    "project": "cookie-tray",
+    "name": "烤盘换算",
+    "status": "2026-12-13 本地完成，未提交小红书",
+    "app_id": null,
+    "zip_sha256": "5179fda69fd1bc76fc1a90dcaad55db45830374f58363a99709d5e9dd8af6844"
   }
 ]
