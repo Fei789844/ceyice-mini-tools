@@ -159,5 +159,12 @@
     "status": "2026-12-13 本地完成，未提交小红书",
     "app_id": null,
     "zip_sha256": "5179fda69fd1bc76fc1a90dcaad55db45830374f58363a99709d5e9dd8af6844"
+  },
+  {
+    "project": "leave-time",
+    "name": "出门倒计时",
+    "status": "2026-12-14 本地完成，未提交小红书",
+    "app_id": null,
+    "zip_sha256": "fc70fc4a55dda77f1b6a18893fc282c3eb9169bb73aa8d28d503d929311779b3"
   }
 ]
