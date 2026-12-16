@@ -173,5 +173,12 @@
     "status": "2026-12-15 本地完成，未提交小红书",
     "app_id": null,
     "zip_sha256": "7bfee9997aebca95e054a9d132dc213857611feb38e56ffbc0a681a5f0c45c12"
+  },
+  {
+    "project": "scarf-gauge",
+    "name": "围巾起针尺",
+    "status": "2026-12-16 本地完成，未提交小红书",
+    "app_id": null,
+    "zip_sha256": "341b87dd4fe1587453d2e5cd0d6aef2ca31d05462bda8c607cde649d68cdfe2e"
   }
 ]

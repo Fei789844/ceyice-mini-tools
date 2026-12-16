@@ -1,0 +1,7 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>围巾起针尺</title><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head>
+<body><main><img src="icon.png" width="84" height="84" alt=""><h1>围巾起针尺</h1><p>先织一小片，摊平量中间 10 厘米，数数横着有几针。</p>
+<form><label>10 厘米内的针数<input id="gauge" type="number" min="1" max="200" step="0.5" required value="18"></label>
+<label>想织多宽（厘米）<input id="width" type="number" min="1" max="150" step="0.1" required value="25"></label>
+<label>花样几针一组<select id="repeat"><option value="1">1 针 · 不限花样</option><option value="2">2 针一组</option><option value="4">4 针一组</option><option value="6">6 针一组</option><option value="8">8 针一组</option></select></label>
+<button>算算起几针</button></form><output aria-live="polite"></output><footer>按整组花样估算。织法另有边针时，按图解补上。</footer></main></body></html>

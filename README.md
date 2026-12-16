@@ -8,6 +8,7 @@
 | [理想好友·双人版](projects/friendship-duo) | 两人作答、答题相似度、相处说明书 | 本地完成，未上传 |
 | [周末回血方式](projects/weekend-recharge) | 六题找到自己的休息安排 | 已发布 |
 | [开工第一步](projects/first-step) | 六题找个容易开始的小动作 | 已发布 |
+| [围巾起针尺](projects/scarf-gauge) | 按小样和花样算起针数 | 仅网页版 |
 | [礼物包装纸尺](projects/gift-wrap) | 按盒子大小裁包装纸 | 仅网页版 |
 | [出门倒计时](projects/leave-time) | 算出收拾和出门时间 | 仅网页版 |
 | [烤盘换算](projects/cookie-tray) | 按饼干块数换算用料 | 仅网页版 |
