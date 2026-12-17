@@ -180,5 +180,12 @@
     "status": "2026-12-16 本地完成，未提交小红书",
     "app_id": null,
     "zip_sha256": "341b87dd4fe1587453d2e5cd0d6aef2ca31d05462bda8c607cde649d68cdfe2e"
+  },
+  {
+    "project": "dumpling-plates",
+    "name": "饺子分盘",
+    "status": "2026-12-17 本地完成，未提交小红书",
+    "app_id": null,
+    "zip_sha256": "3d8456f3f5a74cd8bc2947ea807d7c96eb710eb270fe9d814d4fc16e79393b09"
   }
 ]
