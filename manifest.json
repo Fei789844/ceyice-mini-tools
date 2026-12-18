@@ -187,5 +187,12 @@
     "status": "2026-12-17 本地完成，未提交小红书",
     "app_id": null,
     "zip_sha256": "3d8456f3f5a74cd8bc2947ea807d7c96eb710eb270fe9d814d4fc16e79393b09"
+  },
+  {
+    "project": "winter-scent",
+    "name": "冬夜闻香",
+    "status": "2026-12-18 本地完成，未提交小红书",
+    "app_id": null,
+    "zip_sha256": "8b612b627be9582bc6632c4cbbbfd401154c7e0b3662a269ea733ecb2e1c1d2e"
   }
 ]
