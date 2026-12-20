@@ -201,5 +201,12 @@
     "status": "2026-12-19 本地完成，未提交小红书",
     "app_id": null,
     "zip_sha256": "1b5b5d1c0277220c2ec7264420bf99aca8ddc908e7644e52aac698ee1d2d73c1"
+  },
+  {
+    "project": "winter-playlist",
+    "name": "冬夜点歌",
+    "status": "2026-12-20 本地完成，未提交小红书",
+    "app_id": null,
+    "zip_sha256": "70dcfe42568c624ae5bd302c6f72832e4807d4840dade70f597433a505e30bca"
   }
 ]

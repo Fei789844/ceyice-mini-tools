@@ -8,6 +8,7 @@
 | [理想好友·双人版](projects/friendship-duo) | 两人作答、答题相似度、相处说明书 | 本地完成，未上传 |
 | [周末回血方式](projects/weekend-recharge) | 六题找到自己的休息安排 | 已发布 |
 | [开工第一步](projects/first-step) | 六题找个容易开始的小动作 | 已发布 |
+| [冬夜点歌](projects/winter-playlist) | 按音色和节奏挑歌单 | 仅网页版 |
 | [沙发选片](projects/sofa-cinema) | 三个画面挑电影类型 | 仅网页版 |
 | [冬夜闻香](projects/winter-scent) | 三道题挑冬夜香气 | 仅网页版 |
 | [饺子分盘](projects/dumpling-plates) | 算一锅饺子怎么分盘 | 仅网页版 |
