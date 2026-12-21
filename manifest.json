@@ -208,5 +208,12 @@
     "status": "2026-12-20 本地完成，未提交小红书",
     "app_id": null,
     "zip_sha256": "70dcfe42568c624ae5bd302c6f72832e4807d4840dade70f597433a505e30bca"
+  },
+  {
+    "project": "photo-border",
+    "name": "冬景留白尺",
+    "status": "2026-12-21 本地完成，未提交小红书",
+    "app_id": null,
+    "zip_sha256": "51dc09b3180d769459e31ee95c9d83d08c1febae2f99f273de69428079ac3fbf"
   }
 ]
