@@ -215,5 +215,12 @@
     "status": "2026-12-21 本地完成，未提交小红书",
     "app_id": null,
     "zip_sha256": "51dc09b3180d769459e31ee95c9d83d08c1febae2f99f273de69428079ac3fbf"
+  },
+  {
+    "project": "paper-scraps",
+    "name": "纸边角变身",
+    "status": "2026-12-22 本地完成，未提交小红书",
+    "app_id": null,
+    "zip_sha256": "97fc6bcceb1e146a1dd18a333cd54873170499942c90a3bc46418f7e11ecdd3d"
   }
 ]
