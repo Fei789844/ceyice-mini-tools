@@ -222,5 +222,12 @@
     "status": "2026-12-22 本地完成，未提交小红书",
     "app_id": null,
     "zip_sha256": "97fc6bcceb1e146a1dd18a333cd54873170499942c90a3bc46418f7e11ecdd3d"
+  },
+  {
+    "project": "table-talk",
+    "name": "围炉开场白",
+    "status": "2026-12-23 本地完成，未提交小红书",
+    "app_id": null,
+    "zip_sha256": "7b65bc330b59e3111de44bfbbc4c90ddb2eb56bff36babe60e3ada3ceda0562e"
   }
 ]
