@@ -229,5 +229,12 @@
     "status": "2026-12-23 本地完成，未提交小红书",
     "app_id": null,
     "zip_sha256": "7b65bc330b59e3111de44bfbbc4c90ddb2eb56bff36babe60e3ada3ceda0562e"
+  },
+  {
+    "project": "window-spacing",
+    "name": "窗边挂饰尺",
+    "status": "2026-12-24 批次，本地完成，未提交小红书",
+    "app_id": null,
+    "zip_sha256": "fd8c0148107249dad8c8bebf810120a77072c879bfd61c2d16829a4e5204363d"
   }
 ]
