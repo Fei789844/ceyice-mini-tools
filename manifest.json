@@ -236,5 +236,12 @@
     "status": "2026-12-24 批次，本地完成，未提交小红书",
     "app_id": null,
     "zip_sha256": "fd8c0148107249dad8c8bebf810120a77072c879bfd61c2d16829a4e5204363d"
+  },
+  {
+    "project": "album-runtime",
+    "name": "年末相册片长",
+    "status": "2026-12-28 本地完成，未提交小红书",
+    "app_id": null,
+    "zip_sha256": "c27bc3dce4b9cdadc8387cabeb92685255eb59ee8621873ad1104501dad6a7c8"
   }
 ]
