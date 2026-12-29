@@ -243,5 +243,12 @@
     "status": "2026-12-28 本地完成，未提交小红书",
     "app_id": null,
     "zip_sha256": "c27bc3dce4b9cdadc8387cabeb92685255eb59ee8621873ad1104501dad6a7c8"
+  },
+  {
+    "project": "year-end-journal",
+    "name": "年末手记第一句",
+    "status": "2026-12-29 本地完成，未提交小红书",
+    "app_id": null,
+    "zip_sha256": "3884d9832b721ca9524fe56994b7f5f455833f9251d9e66fbe528f2b2a499921"
   }
 ]

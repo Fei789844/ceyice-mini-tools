@@ -8,6 +8,7 @@
 | [理想好友·双人版](projects/friendship-duo) | 两人作答、答题相似度、相处说明书 | 本地完成，未上传 |
 | [周末回血方式](projects/weekend-recharge) | 六题找到自己的休息安排 | 已发布 |
 | [开工第一步](projects/first-step) | 六题找个容易开始的小动作 | 已发布 |
+| [年末手记第一句](projects/year-end-journal) | 找一句手记开头 | 仅网页版 |
 | [年末相册片长](projects/album-runtime) | 估算照片短片时长 | 仅网页版 |
 | [窗边挂饰尺](projects/window-spacing) | 算一排挂饰的间距 | 仅网页版 |
 | [围炉开场白](projects/table-talk) | 挑一句聚餐开场白 | 仅网页版 |
