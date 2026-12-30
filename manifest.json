@@ -250,5 +250,12 @@
     "status": "2026-12-29 本地完成，未提交小红书",
     "app_id": null,
     "zip_sha256": "3884d9832b721ca9524fe56994b7f5f455833f9251d9e66fbe528f2b2a499921"
+  },
+  {
+    "project": "midnight-screening",
+    "name": "跨年放映钟",
+    "status": "2026-12-30 本地完成，未提交小红书",
+    "app_id": null,
+    "zip_sha256": "8c9cd047a38fe2ffd51f426f31e50db28968c54e81e8b487b2d258e2e5299939"
   }
 ]

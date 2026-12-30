@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>跨年放映钟</title><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head>
+<body><main><img src="icon.png" width="84" height="84" alt=""><h1>跨年放映钟</h1><p>想让喜欢的镜头刚好落在零点？填入播放器上那一刻的进度，倒推跨年夜几点开场。</p>
+<form><label>镜头在第几小时、几分、几秒？</label>
+<div class="time">
+<label>时<input id="hours" type="number" min="0" max="23" required value="1"></label>
+<label>分<input id="minutes" type="number" min="0" max="59" required value="23"></label>
+<label>秒<input id="seconds" type="number" min="0" max="59" required value="45"></label>
+</div><button>算开场时间</button></form>
+<output aria-live="polite"></output><footer>从片头开始，按原速连续播放。先等广告结束，再把进度拉回片头。</footer></main></body></html>
