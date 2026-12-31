@@ -257,5 +257,12 @@
     "status": "2026-12-30 本地完成，未提交小红书",
     "app_id": null,
     "zip_sha256": "8c9cd047a38fe2ffd51f426f31e50db28968c54e81e8b487b2d258e2e5299939"
+  },
+  {
+    "project": "new-year-walk",
+    "name": "新年第一站",
+    "status": "2026-12-31 本地完成，未提交小红书",
+    "app_id": null,
+    "zip_sha256": "86f6b2f501b3bf89816f80f53b74270cbcbd77d28f397fc577d0ae3909b75766"
   }
 ]
