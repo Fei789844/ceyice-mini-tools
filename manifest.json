@@ -264,5 +264,12 @@
     "status": "2026-12-31 本地完成，未提交小红书",
     "app_id": null,
     "zip_sha256": "86f6b2f501b3bf89816f80f53b74270cbcbd77d28f397fc577d0ae3909b75766"
+  },
+  {
+    "project": "hundred-days",
+    "name": "百日小日历",
+    "status": "2027-01-01 本地完成，未提交小红书",
+    "app_id": null,
+    "zip_sha256": "d7340a92f703aa2d512a98b22a850bd813ae35d02814075dacc7a45baf4674b6"
   }
 ]
