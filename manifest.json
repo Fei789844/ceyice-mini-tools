@@ -271,5 +271,12 @@
     "status": "2027-01-01 本地完成，未提交小红书",
     "app_id": null,
     "zip_sha256": "d7340a92f703aa2d512a98b22a850bd813ae35d02814075dacc7a45baf4674b6"
+  },
+  {
+    "project": "tidy-corner",
+    "name": "收拾一小角",
+    "status": "2027-01-02 本地完成，未提交小红书",
+    "app_id": null,
+    "zip_sha256": "fb248d3fea0efb6c8c636ace721e03f6e4260c16369e55304438429d9f494b54"
   }
 ]

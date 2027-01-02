@@ -8,6 +8,7 @@
 | [理想好友·双人版](projects/friendship-duo) | 两人作答、答题相似度、相处说明书 | 本地完成，未上传 |
 | [周末回血方式](projects/weekend-recharge) | 六题找到自己的休息安排 | 已发布 |
 | [开工第一步](projects/first-step) | 六题找个容易开始的小动作 | 已发布 |
+| [收拾一小角](projects/tidy-corner) | 选五分钟整理清单 | 仅网页版 |
 | [百日小日历](projects/hundred-days) | 算出第 7、30、100 天 | 仅网页版 |
 | [新年第一站](projects/new-year-walk) | 挑一条新年散步路线 | 仅网页版 |
 | [跨年放映钟](projects/midnight-screening) | 倒推零点镜头的开场时间 | 仅网页版 |
